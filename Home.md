@@ -1,3 +1,3 @@
-[[STP (Seismogram Transfer Program)|http://scedc.caltech.edu/research-tools/stp-index.html]]  is the Southern California Data Center’s (SCEDC) application for distributing triggered and continuous waveforms, phase data, and event information. STP consists of two parts: a server maintained by the SCEDC, and a command-line client downloaded by users. The command-line client is available for download at \url{http://scedc.caltech.edu/research-tools/downloads.html#stp}. 
- 
-Users can also access STP data through the SCEDC’s web services at [[https://service.scedc.caltech.edu]].
+[[STP (Seismogram Transfer Program)|http://scedc.caltech.edu/research-tools/stp-index.html]]  is the Southern California Data Center’s (SCEDC) application for distributing triggered and continuous waveforms, phase data, and event information. STP consists of two parts: a server maintained by the SCEDC, and a command-line client downloaded by users. The command-line client is available for download at [[http://scedc.caltech.edu/research-tools/downloads.html#stp]]. Users can also access STP data through the SCEDC’s web services at [[https://service.scedc.caltech.edu]].
+
+This wiki is the user manual for the STP command-client.
