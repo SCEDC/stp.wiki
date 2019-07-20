@@ -1,4 +1,4 @@
-The command-line client runs on Unix, Linux, and Mac. On Windows systems, the client runs in Cygwin or the Linux Subsystem for Windows 10. Building the client requires tar and gcc. This tutorial assumes that you are familiar with basic command line usage.
+The command-line client runs on Unix, Linux, and Mac. On Windows systems, the client can be built in Cygwin or the Linux Subsystem for Windows 10, or an existing Cygwin client can be downloaded. Building the client requires tar and gcc. Macs require the XCode command-line tools. This tutorial assumes that you are familiar with basic command line usage.
 
 To install the client, start by downloading the latest tar file from [[http://scedc.caltech.edu/research-tools/downloads.html#stp]]. The following commands are what you would run to unpack and install STP 1.6.3 on a Linux system:
 
