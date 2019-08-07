@@ -43,4 +43,4 @@ will display the manual for the TRIG command.
 
 To see recent announcements, enter `NEWS` at the prompt.
 
-STP commands are case-insensitive –- in other words, “help” is the same as “HELP,” which is the same as “HeLP.” For consistency, all commands in this manual are capitalized, but when you use STP, it does not matter whether you capitalize your commands. 
+STP commands are case-insensitive –- in other words, `help` is the same as `HELP`, which is the same as `HeLP`. For consistency, all commands in this manual are capitalized, but when you use STP, it does not matter whether you capitalize your commands. 
