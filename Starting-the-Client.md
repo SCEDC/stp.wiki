@@ -38,7 +38,7 @@ Entering `HELP` at the prompt displays a list of all help topics. Entering `HELP
 
 ```
 HELP TRIG 
-``
+```
 will display the manual for the TRIG command.
 
 To see recent announcements, enter `NEWS` at the prompt.
